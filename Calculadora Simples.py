@@ -12,7 +12,9 @@ while not sair:
         continue  # Do contrário continua
     num1 = float(num1)
     print('\n')
-    
+
+    operacao = input('Escolha qual operação deseja realizar, "+", "-", "/" ou "*", ou "q" para sair:\n')
+    print('\n')
     
     num2 = input('Digite um número ou "q" para sair:\n')
     if num2.lower() == 'q':
@@ -22,8 +24,7 @@ while not sair:
     num2 = float(num2)
     print('\n')        
     
-    operacao = input('Escolha qual operação deseja realizar, "+", "-", "/" ou "*", ou "q" para sair:\n')
-    print('\n')
+    
     
     if operacao.lower() == 'q':
         sair = True
